@@ -71,9 +71,7 @@ Estou construindo minha jornada na programação, explorando diferentes linguage
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=bGarcia80&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=bGarcia80&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br)
+![GitHub Stats](./github-metrics.svg)
 
 </div>
 

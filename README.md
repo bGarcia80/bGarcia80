@@ -49,9 +49,9 @@ Estou construindo minha jornada na programação, explorando diferentes linguage
 
 | Projeto | Descrição |
 |---|---|
-| 🎵 [Projeto Weird Al](https://github.com/bGarcia80) | Sites dedicados aos álbuns e à carreira de Weird Al Yankovic, reunindo informações, músicas, curiosidades e conteúdos temáticos. |
-| 🌐 [LinkBio](https://github.com/bGarcia80/LinkBio_bruno1kk) | Página de links pessoais para reunir redes sociais, projetos e outras plataformas em um só lugar. |
-| 🛒 [Mercado Nelsol](https://github.com/bGarcia80) | Projeto de site voltado para um mercado, desenvolvido para praticar criação de interfaces e desenvolvimento web. |
+| 🎵 Projeto Weird Al | Sites dedicados aos álbuns e à carreira de Weird Al Yankovic, reunindo informações, músicas, curiosidades e conteúdos temáticos. |
+| 🌐 LinkBio | Página de links pessoais para reunir redes sociais, projetos e outras plataformas em um só lugar. |
+| 🛒 Mercado Nelsol | Projeto de site voltado para um mercado, desenvolvido para praticar criação de interfaces e desenvolvimento web. |
 | 🎤 Projetos temáticos | Sites e páginas inspirados em artistas, músicas, entretenimento e cultura pop. |
 | 💻 Projetos de programação | Exercícios, experimentos e aplicações desenvolvidos durante meus estudos. |
 
